@@ -1,5 +1,7 @@
 # hanzoai/flags
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/flags&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/flags&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/flags&ref=main&action=deploy)
+
 **Feature flags, percentage rollouts, and A/B experiments for the Hanzo platform — one engine, a client in every language.**
 
 The engine is native to [Hanzo Cloud](https://github.com/hanzoai/cloud): flag
